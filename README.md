@@ -20,19 +20,19 @@ O **SerenaMente** permite ao usuário explorar práticas organizadas por modalid
 
 ---
 
----
+##  Capturas de Tela
 
-## 📸 Capturas de Tela
 
-| Tela Inicial | Lista de Práticas |
-| :---: | :---: |
-| <img src="./screenshots/home.png" width="250" alt="Tela Inicial" /> | <img src="./screenshots/praticas.png" width="250" alt="Lista de Práticas" /> |
+| Tela Inicial | Categoria Yoga | Categoria Meditação |
+| :---: | :---: | :---: |
+| <img src="screenshots/home.jpg" width="220" alt="Tela Inicial" /> | <img src="screenshots/categoria_yoga.jpg" width="220" alt="Categoria Yoga" /> | <img src="screenshots/categoria_meditacao.jpg" width="220" alt="Categoria Meditação" /> |
 
-| Guia Visual de Respiração | Minha Sessão |
-| :---: | :---: |
-| <img src="./screenshots/pranayama.png" width="250" alt="Guia Visual de Respiração" /> | <img src="./screenshots/sessao.png" width="250" alt="Minha Sessão" /> |
+| Lista de Práticas | Guia Visual de Respiração | Áudio Guiado |
+| :---: | :---: | :---: |
+| <img src="screenshots/pratica2.jpg" width="220" alt="Lista de Práticas" /> | <img src="screenshots/pratica.jpg" width="220" alt="Guia Visual de Respiração" /> | <img src="screenshots/pratica_1.jpg" width="220" alt="Áudio Guiado" /> |
 
-## Funcionamento do aplicativo
+
+##  Funcionamento do aplicativo
 
 O fluxo principal funciona da seguinte maneira:
 
@@ -50,6 +50,7 @@ Lista de práticas (Cards com duração, nível e imagem)
 Detalhes da prática (Áudio guiado, Guia visual, Temporizador e Passo a passo)
     ↓
 Minha Sessão / Gerenciar Práticas
+
 
 ---
 
@@ -70,11 +71,11 @@ SerenaMente/
 ├── metro.config.js      # Configuração do Metro Bundler
 ├── package.json         # Dependências e scripts
 └── README.md            # Documentação do projeto
-
+```
 
 ---
 
-## Tecnologias utilizadas
+##  Tecnologias Utilizadas
 
 - **React Native**
 - **Expo**
