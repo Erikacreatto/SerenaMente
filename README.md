@@ -1,22 +1,36 @@
-# SerenaMente
+# 🪷 SerenaMente
 
-Aplicativo mobile desenvolvido em React Native com Expo, voltado ao bem-estar e à prática de Yoga e Meditação.
+Aplicativo mobile desenvolvido em **React Native** com **Expo** e **TypeScript**, voltado ao bem-estar, autocuidado e à prática de **Yoga** e **Meditação**.
 
-O SerenaMente permite ao usuário visualizar diferentes práticas, organizadas por modalidades e subcategorias, consultar detalhes e acompanhar orientações passo a passo.
+O **SerenaMente** permite ao usuário explorar práticas organizadas por modalidades e subcategorias, acompanhar conduções em áudio, utilizar um guia visual de respiração interativo, controlar o tempo de execução, montar sessões personalizadas e gerenciar suas próprias práticas diretamente no dispositivo.
 
+---
 
 ## Funcionalidades
 
-- Visualização das modalidades de Yoga e Meditação.
-- Organização das práticas por subcategorias.
-- Exibição de cards das práticas.
-- Visualização dos detalhes de cada prática.
-- Informações sobre duração e nível.
-- Orientações passo a passo.
-- Imagens relacionadas às práticas.
-- Frase do dia.
-- Navegação entre as telas do aplicativo.
-- Armazenamento local das práticas utilizando SQLite.
+- **Modalidades e Subcategorias:** Navegação estruturada entre **Yoga** (*Asanas*, *Pranayamas* e Relaxamento) e **Meditação** (*Yoga Nidra*, *Mindfulness*, *Mapeamento Sensorial* e *Metta*).
+- **Frase do Dia:** Mensagem inspiradora na tela inicial para acolher o momento da prática.
+- **Condução em Áudio Guiado:** Reprodução de narrações locais integradas às práticas de meditação e pranayamas (com suporte nativo para vídeos demonstrativos).
+- **Guia Visual de Respiração (*Pranayamas*):** Animação interativa sincronizada com feedback tátil (*Haptics*) e ritmos específicos:
+  - **Nadi Shodhana:** Ritmo `4 • 4 • 6` com orientação dinâmica de alternância entre as narinas.
+  - **Dirga Pranayama:** Ritmo `6 • 2 • 6` acompanhando a respiração completa em três partes (abdômen, costelas e peito).
+- **Temporizador Integrado:** Cronômetro regressivo ajustado à duração de cada prática, com alerta tátil e notificação ao concluir.
+- **Orientações Passo a Passo (Accordion):** Instruções escritas organizadas em bloco recolhível para manter a interface limpa durante a prática.
+- **Minha Sessão & Gerenciamento (CRUD):** Persistência local com **SQLite** para adicionar práticas à sessão do dia, acompanhar o progresso e cadastrar, editar ou excluir práticas.
+
+---
+
+---
+
+## 📸 Capturas de Tela
+
+| Tela Inicial | Lista de Práticas |
+| :---: | :---: |
+| <img src="./screenshots/home.png" width="250" alt="Tela Inicial" /> | <img src="./screenshots/praticas.png" width="250" alt="Lista de Práticas" /> |
+
+| Guia Visual de Respiração | Minha Sessão |
+| :---: | :---: |
+| <img src="./screenshots/pranayama.png" width="250" alt="Guia Visual de Respiração" /> | <img src="./screenshots/sessao.png" width="250" alt="Minha Sessão" /> |
 
 ## Funcionamento do aplicativo
 
@@ -25,75 +39,78 @@ O fluxo principal funciona da seguinte maneira:
 ```text
 Aplicativo
     ↓
-Home
+Home (Frase do dia & Modalidades)
     ↓
-Escolha da modalidade
+Escolha da modalidade (Yoga ou Meditação)
     ↓
-Yoga ou Meditação
+Subcategorias
     ↓
-Categorias
+Lista de práticas (Cards com duração, nível e imagem)
     ↓
-Lista de práticas
+Detalhes da prática (Áudio guiado, Guia visual, Temporizador e Passo a passo)
     ↓
-Seleção de uma prática
-    ↓
-Detalhes da prática
+Minha Sessão / Gerenciar Práticas
 
-```
-
-## Estrutura do projeto
-
-A estrutura principal do projeto está organizada de forma a separar telas, componentes, dados, imagens e banco de dados.
-```text
+---
 
 SerenaMente/
 │
-├── assets/          # Imagens e recursos visuais
-├── components/      # Componentes reutilizáveis
-├── data/            # Dados e referências de imagens
-├── database/        # Configuração e inicialização do SQLite
-├── screens/         # Telas do aplicativo
+├── assets/
+│   ├── audios/          # Narrações guiadas de meditação e pranayamas
+│   ├── banners/         # Banners das categorias (Yoga e Meditação)
+│   └── praticas/        # Imagens de referência das posturas e práticas
+├── components/          # Componentes reutilizáveis (ex.: PraticaCard)
+├── data/                # Mapeamento local de imagens, áudios e vídeos
+├── database/            # Configuração, tabelas e inicialização do SQLite
+├── screens/             # Telas do aplicativo (Home, Lista, Detalhes, Sessão, Gerenciar)
+├── screenshots/         # Capturas de tela do aplicativo
 │
-├── App.tsx          # Componente principal
-├── index.ts         # Entrada do aplicativo
-├── metro.config.js  # Configuração do Metro
-├── package.json     # Dependências e scripts
-└── README.md        # Documentação do projeto
-```
+├── App.tsx              # Componente principal e configuração de navegação
+├── index.ts             # Ponto de entrada do aplicativo
+├── metro.config.js      # Configuração do Metro Bundler
+├── package.json         # Dependências e scripts
+└── README.md            # Documentação do projeto
+
+
+---
 
 ## Tecnologias utilizadas
-- React Native
-- Expo
-- TypeScript
-- SQLite
-- Expo SQLite
-- React Navigation
-- Git
-- GitHub
+
+- **React Native**
+- **Expo**
+- **TypeScript**
+- **Expo SQLite** (Banco de dados relacional local)
+- **Expo Audio & Expo Video** (Reprodução de mídias guiadas)
+- **Expo Haptics & Animated API** (Feedback tátil e animações fluidas)
+- **React Navigation** (Navegação entre telas)
+- **Git & GitHub**
+
+---
 
 ## Contexto acadêmico
 
-Projeto acadêmico desenvolvido para aplicação prática dos conhecimentos adquiridos na disciplina de Programação para Dispositivos Móveis II.
+Projeto acadêmico desenvolvido para aplicação prática dos conhecimentos adquiridos na disciplina de **Programação para Dispositivos Móveis II**.
 
 Durante o desenvolvimento foram aplicados conceitos de:
 
-- Desenvolvimento mobile
-- React Native
-- Componentização
-- TypeScript
-- Navegação entre telas
-- Props
-- Hooks
-- Banco de dados SQLite
-- Consultas SQL
-- Organização de dados
-- Interface e experiência do usuário
+- Desenvolvimento mobile multiplataforma
+- React Native com TypeScript
+- Componentização e reutilização de interface
+- Navegação entre telas e passagem de parâmetros
+- Props e Hooks (`useState`, `useEffect`)
+- Animações nativas (`Animated`) e feedback tátil (`Haptics`)
+- Reprodução de recursos multimídia locais (áudio, vídeo e imagens)
+- Persistência de dados local com SQLite e consultas SQL (CRUD)
+- Organização de arquitetura e experiência do usuário (UI/UX)
+
+---
 
 ## Desenvolvimento
 
-Projeto desenvolvido como parte da formação em Desenvolvimento de Software Multiplataforma.
+Projeto desenvolvido como parte da formação em **Desenvolvimento de Software Multiplataforma**.
+
+---
 
 ## Licença
 
 Projeto desenvolvido para fins acadêmicos.
-

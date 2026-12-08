@@ -20,6 +20,7 @@ export default function Modalidade(props: ModalidadeProps) {
         </Pressable>
     );
 }
+
 const styles = StyleSheet.create({
     card: {
         borderRadius: 16,

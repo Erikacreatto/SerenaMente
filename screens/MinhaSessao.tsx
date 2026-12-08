@@ -20,7 +20,8 @@ export	default	function	MinhaSessao()	{
 		useEffect(()	=>	{
 				carregarSessao();
 		},	[]);
-		//	SELECT	na	tabela	sessao
+		
+		// SELECT na tabela sessao
 		async	function	carregarSessao()	{
 				const	resultado	=	await	db.getAllAsync(`
 						SELECT	*
@@ -29,7 +30,7 @@ export	default	function	MinhaSessao()	{
 				`)	as	ItemSessao[];
 				setItens(resultado);
 		}
-		//	DELETE	na	tabela	sessao
+		// DELETE na tabela sessao
 		async	function	removerItem(id:	number)	{
 				await	db.runAsync(
 						`
@@ -40,7 +41,7 @@ export	default	function	MinhaSessao()	{
 				);
 				carregarSessao();
 		}
-		//	Marca	a	prática	como	concluída
+		// Marca a prática como concluída
 		async	function	concluirItem(id:	number)	{
 				await	db.runAsync(
 						`

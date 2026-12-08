@@ -1,7 +1,7 @@
 import { View, Text, Image, Pressable, StyleSheet } from 'react-native';
 import imagens from '../data/imagens';
 
-//	Define	o	tipo	da	prática
+// Define o tipo da prática
 export type Pratica = {
     id: number;
     nome: string;
